@@ -11,9 +11,10 @@ body {
     margin: 0;
     padding: 0;
 
-    cursor: none;
+    /* vvv temperary vvv */
+    cursor: pointer;
     overflow: hidden;
-    background: #000;
+    background: green;
     /* background-image: repeating-linear-gradient(180deg, rgba(97, 97, 97, 0.1) 0px, rgba(97, 97, 97, 0.1) 2px, transparent 2px, transparent 4px), linear-gradient(225deg, rgb(15, 15, 15), rgb(15, 15, 15)); */
     font-size: 2rem;
     color: #dbdbdb;
